@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <title>Sunny Sweep</title>
+  <rect width="32" height="32" rx="8" fill="#ffcb39"/>
+  <g stroke="#102d43" stroke-width="2">
+    <path d="M2 16c0-6 6-10 14-10s14 4 14 10v4c0 6-8 7-14 7S2 26 2 20Z" fill="#fff9e8"/>
+    <rect x="11" y="4" width="10" height="5" rx="2.5" fill="#32dbc0"/>
+    <rect x="5" y="12" width="22" height="13" rx="4" fill="#102d43"/>
+  </g>
+  <path d="M10 16v4m12-4v4m-8-1q2 4.7 4 0" stroke="#75ffe1" fill="none" stroke-width="2.6" stroke-linecap="round"/>
+</svg>
